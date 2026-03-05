@@ -1,0 +1,161 @@
+/* Allgemeine Styles */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0 20px;
+    background-color: #f5f5f5;
+    color: #333;
+}
+
+header, footer {
+    background-color: #004080;
+    color: white;
+    padding: 10px 20px;
+}
+
+header h1 {
+    margin: 0;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 10px 0;
+}
+
+nav li {
+    display: inline;
+    margin-right: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+main {
+    margin: 20px 0;
+}
+
+h2 {
+    color: #004080;
+}
+
+/* Tabelle */
+table {
+    border-collapse: collapse;
+    width: 100%;
+    background-color: white;
+}
+
+table, th, td {
+    border: 1px solid #ccc;
+}
+
+th, td {
+    padding: 10px;
+    text-align: left;
+}
+
+/* Moderne Galerie */
+.galerie {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 15px;
+    margin-top: 15px;
+}
+
+.galerie img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 8px;
+    transition: transform 0.3s, box-shadow 0.3s;
+    cursor: pointer;
+}
+
+.galerie img:hover {
+    transform: scale(1.05);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+}
+
+.start-bilder {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 15px;
+    margin-top: 15px;
+}
+
+.start-bilder img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 8px;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.start-bilder img:hover {
+    transform: scale(1.05);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+}
+
+/* Formular */
+form input, form textarea {
+    width: 100%;
+    max-width: 500px;
+    padding: 8px;
+    margin-top: 5px;
+    margin-bottom: 15px;
+    border-radius: 4px;
+    border: 1px solid #ccc;
+}
+
+/* BODY und HTML auf volle Höhe */
+html, body {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+}
+
+/* MAIN nimmt den restlichen Platz ein */
+main {
+    flex: 1;
+}
+
+/* Footer immer unten */
+footer {
+    background-color: #004080;
+    color: white;
+    text-align: center;
+    padding: 10px 20px;
+}
+
+/* Responsive Design */
+@media (max-width: 600px) {
+
+    nav li {
+        display: block;
+        margin: 5px 0;
+    }
+
+    .galerie, .start-bilder {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .galerie img, .start-bilder img {
+        width: 100%;
+        max-width: 100%;
+        height: auto;
+    }
+
+    form input, form textarea {
+        width: 100%;
+    }
+}
